@@ -2,7 +2,12 @@
 
 A premium, cyberpunk-themed web application that generates a personalized "Year in Code" retrospective for any GitHub user. Built with Next.js 15, Tailwind CSS, and Framer Motion.
 
-![GitHub Wrapped 2025 Preview](/public/preview.png)
+![GitHub Wrapped 2025 Preview](/public/preview-landing.svg)
+
+<div align="center">
+  <img src="/public/preview-landing.svg" width="48%" alt="Landing Page Preview" />
+  <img src="/public/preview-dashboard.svg" width="48%" alt="Dashboard Preview" />
+</div>
 
 ## ✨ Features
 
