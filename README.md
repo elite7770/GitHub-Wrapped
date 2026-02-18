@@ -1,36 +1,69 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 2025 GitHub Wrapped 🚀
 
-## Getting Started
+A premium, cyberpunk-themed web application that generates a personalized "Year in Code" retrospective for any GitHub user. Built with Next.js 15, Tailwind CSS, and Framer Motion.
 
-First, run the development server:
+![GitHub Wrapped 2025 Preview](/public/preview.png)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## ✨ Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- **Real 2025 Data**: Analysis is strictly scoped to commits and activity from Jan 1, 2025 - Dec 31, 2025.
+-   **Developer Persona**: Discover if you are "The Architect", "The Tinkerer", or "The Grinder" based on your actual 2025 coding behavior.
+-   **Weekly Rhythm**: Interactive visualization of your commit patterns across the week (replacing generic heatmaps).
+-   **Language DNA**: A historical stream of your tech stack evolution.
+-   **Dynamic Social Cards**: Share your wrapped with a custom-generated Open Graph image featuring your avatar and stats.
+-   **Neon Aesthetic**: Using a custom design system with glassmorphism and smooth animations.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## �️ Tech Stack
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+-   **Framework**: Next.js 15+ (App Router)
+-   **Styling**: Tailwind CSS v4
+-   **Animations**: Framer Motion
+-   **Charts**: Nivo (Stream, Line, Radar)
+-   **Data**: GitHub GraphQL API
+-   **Optimization**: Dynamic OG Images (`next/og`)
 
-## Learn More
+## � Getting Started
 
-To learn more about Next.js, take a look at the following resources:
+1.  **Clone the repository**
+    ```bash
+    git clone https://github.com/yourusername/github-wrapped-2025.git
+    cd github-wrapped-2025
+    ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+2.  **Install dependencies**
+    ```bash
+    npm install
+    # or
+    yarn install
+    ```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+3.  **Configure Environment**
+    Create a `.env.local` file in the root:
+    ```env
+    GITHUB_TOKEN=your_github_pat_here
+    ```
+    > **Note**: You need a GitHub Personal Access Token (PAT) with `read:user` and `read:org` scopes.
 
-## Deploy on Vercel
+4.  **Run Development Server**
+    ```bash
+    npm run dev
+    ```
+    Open [http://localhost:3000](http://localhost:3000) to see the app.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 📦 Deployment
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This project is optimized for deployment on **Vercel**.
+
+1.  Push your code to GitHub.
+2.  Import the project into Vercel.
+3.  Add your `GITHUB_TOKEN` in the Vercel Project Settings > Environment Variables.
+4.  Deploy!
+
+## 🔒 Privacy & Data
+
+-   **No Database**: We do not store your data. All analysis happens on-the-fly.
+-   **Secure Token**: Your GITHUB_TOKEN is only used server-side and never exposed to the client.
+
+## � License
+
+MIT License. Built for the developer community.
